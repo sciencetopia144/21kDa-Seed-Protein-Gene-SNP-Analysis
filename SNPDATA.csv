@@ -1,0 +1,29 @@
+Minimum,Maximum,Length,gene,product,protein_id,CDS Position,Change,Codon Change,Amino Acid Change,Coverage,Polymorphism Type,Protein Effect,Variant Frequency,Variant P-Value (approximate)
+"1,31,454","1,31,454",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,16,G -> A,GCT -> ACT,A -> T,10,SNP (transition),Substitution,30.00%,1.20E-07
+"1,40,136","1,40,136",1,LOC18604295,21 kDa seed protein-like,XP_017985239.1,76,C -> G,GCT -> CCT,A -> P,14,SNP (transversion),Substitution,42.90%,4.60E-11
+"1,31,517","1,31,518",2,LOC18604297,21 kDa seed protein-like,XP_017985238.1,79,AC -> GT,ACA -> GTA,T -> V,14,Substitution,Substitution,28.60%,9.90E-10
+"1,31,473","1,31,473",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,35,C -> T,TCT -> TTT,S -> F,15,SNP (transition),Substitution,40.00%,5.00E-15
+"1,31,468","1,31,469",2,LOC18604297,21 kDa seed protein-like,XP_017985238.1,30,CC -> TT,"CTC,CTC -> CTT,TTC",LL -> LF,15,Substitution,Substitution,40.00%,5.00E-15
+"1,31,463","1,31,463",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,25,T -> G,TTG -> GTG,L -> V,16,SNP (transversion),Substitution,37.50%,7.90E-15
+"1,31,523","1,31,523",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,85,A -> G,AAG -> GAG,K -> E,14,SNP (transition),Substitution,28.60%,9.90E-10
+"1,31,484","1,31,484",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,46,A -> G,ATA -> GTA,I -> V,16,SNP (transition),Substitution,37.50%,7.90E-15
+"1,31,503","1,31,503",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,65,G -> T,GGG -> GTG,G -> V,14,SNP (transversion),Substitution,28.60%,9.90E-10
+"1,31,503","1,31,503",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,65,G -> A,GGG -> GAG,G -> E,14,SNP (transition),Substitution,28.60%,9.90E-10
+"1,31,499","1,31,499",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,61,T -> C,TTT -> CTT,F -> L,15,SNP (transition),Substitution,33.30%,3.00E-12
+"1,31,482","1,31,482",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,44,C -> T,GCA -> GTA,A -> V,16,SNP (transition),Substitution,43.80%,1.10E-17
+"1,31,454","1,31,454",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,16,G -> A,GCT -> ACT,A -> T,16,SNP (transition),Substitution,37.50%,7.90E-15
+"1,31,941","1,31,941",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,503,A -> T,TAC -> TTC,Y -> F,9,SNP (transversion),Substitution,55.60%,1.30E-13
+"1,31,946","1,31,946",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,508,C -> A,CCT -> ACT,P -> T,9,SNP (transversion),Substitution,55.60%,1.30E-13
+"1,31,915","1,31,917",3,LOC18604297,21 kDa seed protein-like,XP_017985238.1,477,TGG -> CAA,"AAT,GGA -> AAC,AAA",NG -> NK,9,Substitution,Substitution,44.40%,1.30E-10
+"1,31,926","1,31,926",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,488,G -> A,GGT -> GAT,G -> D,10,SNP (transition),Substitution,40.00%,2.10E-10
+"1,31,941","1,31,941",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,503,A -> T,TAC -> TTC,Y -> F,12,SNP (transversion),Substitution,58.30%,7.90E-19
+"1,31,981","1,31,981",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,543,C -> A,AGC -> AGA,S -> R,12,SNP (transversion),Substitution,41.70%,7.90E-13
+"1,32,015","1,32,017",2,LOC18604297,21 kDa seed protein-like,XP_017985238.1,577,CGG -> TGT,CGG -> TGT,R -> C,10,Substitution,Substitution,40.00%,2.10E-10
+"1,31,946","1,31,946",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,508,C -> A,CCT -> ACT,P -> T,12,SNP (transversion),Substitution,58.30%,7.90E-19
+"1,31,915","1,31,917",3,LOC18604297,21 kDa seed protein-like,XP_017985238.1,477,TGG -> CAA,"AAT,GGA -> AAC,AAA",NG -> NK,10,Substitution,Substitution,50.00%,2.50E-13
+"1,31,973","1,31,973",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,535,C -> A,CTA -> ATA,L -> I,12,SNP (transversion),Substitution,41.70%,7.90E-13
+"1,31,985","1,31,985",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,547,A -> C,ATT -> CTT,I -> L,12,SNP (transversion),Substitution,41.70%,7.90E-13
+"1,32,021","1,32,022",2,LOC18604297,21 kDa seed protein-like,XP_017985238.1,583,GG -> TC,GGT -> TCT,G -> S,10,Substitution,Substitution,30.00%,1.20E-07
+"1,31,922","1,31,922",1,LOC18604297,21 kDa seed protein-like,XP_017985238.1,484,T -> C,TTC -> CTC,F -> L,10,SNP (transition),Substitution,50.00%,2.50E-13
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
